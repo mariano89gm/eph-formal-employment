@@ -1,4 +1,4 @@
-"""
+r"""
 Descarga las bases de microdatos de la EPH (INDEC) y las descomprime.
 
 Uso (desde la carpeta del proyecto):
