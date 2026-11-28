@@ -10,7 +10,8 @@ FROM read_csv(
     delim = ';',
     header = true,
     union_by_name = true,
-    filename = true
+    filename = true,
+    nullstr = ['NA','']
 );
 
 CREATE OR REPLACE TABLE hogar_raw AS
@@ -20,5 +21,6 @@ FROM read_csv(
     delim = ';',
     header = true,
     union_by_name = true,
-    filename = true
+    filename = true,
+    nullstr = ['NA','']
 );
